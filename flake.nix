@@ -7,7 +7,7 @@
       mkShell {
         packages = [
           gcc
-          sdl12-compat
+          sdl3
         ];
       };
   };
